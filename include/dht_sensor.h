@@ -1,0 +1,4 @@
+#pragma once
+
+void dht_setup();
+void dht_loop();
